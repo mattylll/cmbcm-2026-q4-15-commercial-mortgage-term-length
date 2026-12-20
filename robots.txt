@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattylll.github.io/cmbcm-2026-q4-15-commercial-mortgage-term-length/sitemap.xml
